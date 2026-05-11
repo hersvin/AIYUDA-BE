@@ -1,0 +1,103 @@
+{
+  "expo": {
+    "name": "AI-yuda",
+    "slug": "AI-yuda",
+    "scheme": "app",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "primaryColor": "#72A7FF",
+    "orientation": "portrait",
+    "icon": "",
+    "platforms": ["ios", "android", "web"],
+    "splash": {
+      "image": "",
+      "icon": "",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "userInterfaceStyle": "light",
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleAllowMixedLocalizations": true,
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true,
+          "NSAllowsLocalNetworking": true,
+          "NSExceptionDomains": {
+            "10.0.1.26:7001": {
+              "NSIncludesSubdomains": true,
+              "NSTemporaryExceptionAllowsInsecureHTTPLoads": true,
+              "NSTemporaryExceptionMinimumTLSVersion": "TLSv1.1"
+            },
+            "10.0.1.26:7008": {
+              "NSIncludesSubdomains": true,
+              "NSTemporaryExceptionAllowsInsecureHTTPLoads": true,
+              "NSTemporaryExceptionMinimumTLSVersion": "TLSv1.1"
+            },
+            "exp.direct": {
+              "NSIncludesSubdomains": true,
+              "NSExceptionAllowsInsecureHTTPLoads": true,
+              "NSTemporaryExceptionMinimumTLSVersion": "TLSv1.1"
+            }
+          }
+        }
+      }
+    },
+    "android": {
+      "userInterfaceStyle": "light",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA_ROLL",
+        "INTERNET"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "",
+        "backgroundColor": ""
+      },
+      "package": ""
+    },
+    "web": {
+      "favicon": "",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true,
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          },
+          "ios": {
+            "infoPlist": {
+              "CFBundleAllowMixedLocalizations": true,
+              "NSAppTransportSecurity": {
+                "NSAllowsArbitraryLoads": true,
+                "NSAllowsLocalNetworking": true,
+                "NSExceptionDomains": {
+                  "NSIncludesSubdomains": true,
+                  "NSTemporaryExceptionAllowsInsecureHTTPLoads": true,
+                  "NSTemporaryExceptionMinimumTLSVersion": "TLSv1.1"
+                }
+              }
+            }
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
